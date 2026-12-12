@@ -1,0 +1,10 @@
+# Project-scoped MCP configuration. Codex loads this only for a trusted project.
+[mcp_servers.group_chat_diplomat]
+command = "/Users/sarvieka/Desktop/group-chat-diplomat/.venv/bin/python"
+args = ["-m", "group_chat_diplomat.server"]
+cwd = "/Users/sarvieka/Desktop/group-chat-diplomat"
+enabled = true
+enabled_tools = ["get_group_status", "recommend_restaurants", "book_activity"]
+startup_timeout_sec = 20
+tool_timeout_sec = 30
+default_tools_approval_mode = "auto"

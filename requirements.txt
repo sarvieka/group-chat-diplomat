@@ -1,0 +1,2 @@
+# The official OpenAI MCP connection guide uses this known v1 API version.
+mcp==1.26.0

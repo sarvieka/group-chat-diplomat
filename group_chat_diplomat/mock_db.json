@@ -1,0 +1,21 @@
+{
+  "required_confirmations": 6,
+  "members": [
+    {"id": "m1", "name": "Aarav", "budget_inr": 500, "availability": ["Saturday dinner"], "confirmation": "confirmed"},
+    {"id": "m2", "name": "Diya", "budget_inr": 1500, "availability": ["Saturday dinner", "Sunday dinner"], "confirmation": "confirmed"},
+    {"id": "m3", "name": "Kabir", "budget_inr": 1200, "availability": ["Saturday dinner"], "confirmation": "confirmed"},
+    {"id": "m4", "name": "Meera", "budget_inr": 1000, "availability": ["Sunday dinner"], "confirmation": "pending"},
+    {"id": "m5", "name": "Rohan", "budget_inr": 900, "availability": ["Saturday dinner"], "confirmation": "pending"},
+    {"id": "m6", "name": "Sana", "budget_inr": 1500, "availability": ["Saturday dinner", "Sunday dinner"], "confirmation": "pending"},
+    {"id": "m7", "name": "Ishaan", "budget_inr": 800, "availability": ["Sunday dinner"], "confirmation": "pending"},
+    {"id": "m8", "name": "Tara", "budget_inr": 1100, "availability": [], "confirmation": "pending"}
+  ],
+  "restaurants": [
+    {"id": "rest_amber", "name": "Amber Courtyard", "price_per_person_inr": 1800, "available_slots": ["Saturday dinner"]},
+    {"id": "rest_monsoon", "name": "Monsoon Table", "price_per_person_inr": 1200, "available_slots": ["Saturday dinner", "Sunday dinner"]},
+    {"id": "rest_pepper", "name": "Pepper House", "price_per_person_inr": 750, "available_slots": ["Saturday dinner"]}
+  ],
+  "booking_function_calls": 0,
+  "booking_executed": false,
+  "booking": null
+}
