@@ -94,7 +94,7 @@ sequenceDiagram
     Failproof->>DB: Read explicit confirmations and threshold
     alt IDs do not match or fewer than 6 confirmed
         Failproof-->>Codex: DENY with reason
-        Note over MCP,DB: Python book_activity is not called; booking state is unchanged
+        Note over MCP,DB: Python book_activity is not called and booking state is unchanged
         Codex-->>User: Explain denial; request more confirmations
     else Exact confirmed IDs supplied and threshold met
         Failproof-->>Codex: ALLOW
